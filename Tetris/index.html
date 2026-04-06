@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Tetris</title>
+    <!-- Use Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="tetris-wrapper">
+        <div class="side-panel left-panel">
+            <div class="panel-box">
+                <h2>Score</h2>
+                <p id="score-display">0</p>
+            </div>
+            <div class="panel-box">
+                <h2>Level</h2>
+                <p id="level-display">1</p>
+            </div>
+            <div class="panel-box">
+                <h2>Lines</h2>
+                <p id="lines-display">0</p>
+            </div>
+        </div>
+        
+        <div class="game-container">
+            <canvas id="tetris-canvas" width="300" height="600"></canvas>
+            <div id="overlay" class="overlay">
+                <h1 id="overlay-title">TETRIS</h1>
+                <p id="overlay-msg">Press Start to Play</p>
+                <button id="start-btn">START GAME</button>
+            </div>
+        </div>
+        
+        <div class="side-panel right-panel">
+            <div class="panel-box">
+                <h2>Next</h2>
+                <canvas id="next-canvas" width="120" height="120"></canvas>
+            </div>
+            <div class="controls-hint">
+                <p>Controls:</p>
+                <ul>
+                    <li><kbd>←</kbd> <kbd>→</kbd> Move</li>
+                    <li><kbd>↑</kbd> Rotate</li>
+                    <li><kbd>↓</kbd> Soft Drop</li>
+                    <li><kbd>Space</kbd> Hard Drop</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
